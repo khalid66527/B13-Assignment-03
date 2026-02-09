@@ -12,9 +12,7 @@ function newPrice(currentPrice, discount) {
 
     return totalPrice.toFixed(3);
 }
-// console.log(newPrice(1500, 20));
-// console.log(newPrice('5454', 15));
-
+ 
 function validOtp(otp) {
     const otpIsString = typeof otp !== 'string';
     if (otpIsString) {
@@ -28,8 +26,7 @@ function validOtp(otp) {
         return false;
     }
 }
-// console.log(validOtp("ph-10985"));  
-// console.log(validOtp("ph-1234"));   
+ 
 function finalScore (omr) {
     const right = omr.right;
     const wrong = omr.wrong;
@@ -42,8 +39,7 @@ function finalScore (omr) {
     const score = right * 1 + wrong * -0.5 + skip * 0;
     return Math.round(score);
 }
-// console.log(finalScore({"right":67,"wrong":23,"skip":10}));// 56
-// console.log(finalScore({"right":80,"wrong":25,"skip":0}));  // Invalid
+
 function gonoVote(array) {
     if (!Array.isArray(array)) {
         return "Invalid";
@@ -62,8 +58,7 @@ function gonoVote(array) {
     }
     else{return false;}
 }
-// console.log(gonoVote(["ha","na","ha","ha"])); // true
-// console.log(gonoVote(["ha","na","ha","na","ha"])); // equal
+
 function analyzeText(str) {
     if (typeof str !== "string" || str.trim() === "") {
         return "Invalid";
@@ -81,7 +76,5 @@ function analyzeText(str) {
         token: token
     }
 }
-// console.log(analyzeText("Hello world"));
-// console.log(analyzeText("Keep coding keep shining"));
 
 
